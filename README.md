@@ -14,9 +14,11 @@ An **institutional website** developed in partnership with a colleague as part o
 
 <details>
 <summary>
+   <kbd>
    <a href="#versao-pt">
     <img src="https://img.shields.io/badge/Ver%20em%20Portugu%C3%AAs-009639?style=for-the-badge" alt="Ver em Português">
   </a>
+   </kbd>
 </summary>
 
 <br>
