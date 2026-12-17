@@ -40,6 +40,7 @@ Um **site institucional** desenvolvido em conjunto com um colega no âmbito do n
 **Studying now**
 
 <table><tr>
+<td align="center" width="110"><a href="#t-linux" title="Linux"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/linux/linux-original.svg" width="56" height="56" alt="Linux"></a><br><sub><b>Linux</b></sub></td>
 <td align="center" width="110"><a href="#t-python" title="Python"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" width="56" height="56" alt="Python"></a><br><sub><b>Python</b></sub></td>
 
 </table>
@@ -72,7 +73,18 @@ Um **site institucional** desenvolvido em conjunto com um colega no âmbito do n
 <td align="center" width="110"><a href="#t-railway" title="Railway"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/railway/white"><img src="https://cdn.simpleicons.org/railway/181717" width="56" height="56" alt="Railway"></picture></a><br><sub><b>Railway</b></sub></td>
 <td align="center" width="110"><a href="#t-git" title="Git"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" width="56" height="56" alt="Git"></a><br><sub><b>Git</b></sub></td>
 <td align="center" width="110"><a href="#t-github" title="GitHub"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/white"><img src="https://cdn.simpleicons.org/github/181717" width="56" height="56" alt="GitHub"></picture></a><br><sub><b>GitHub</b></sub></td>
-</tr></table>
+</tr>
+<tr>
+<td align="center" width="110"><a href="#t-nextjs" title="Next.js"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/nextdotjs/white"><img src="https://cdn.simpleicons.org/nextdotjs/000000" width="56" height="56" alt="Next.js"></picture></a><br><sub><b>Next.js</b></sub></td>
+<td align="center" width="110"><a href="#t-strapi" title="Strapi"><img src="https://cdn.simpleicons.org/strapi/4945FF" width="56" height="56" alt="Strapi"></a><br><sub><b>Strapi</b></sub></td>
+<td align="center" width="110"><a href="#t-docker" title="Docker"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" width="56" height="56" alt="Docker"></a><br><sub><b>Docker</b></sub></td>
+<td align="center" width="110"><a href="#t-meilisearch" title="Meilisearch"><img src="https://cdn.simpleicons.org/meilisearch/FF5CAA" width="56" height="56" alt="Meilisearch"></a><br><sub><b>Meilisearch</b></sub></td>
+<td align="center" width="110"><a href="#t-render" title="Render"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/render/white"><img src="https://cdn.simpleicons.org/render/000000" width="56" height="56" alt="Render"></picture></a><br><sub><b>Render</b></sub></td>
+<td align="center" width="110"><a href="#t-cloudinary" title="Cloudinary"><img src="https://cdn.simpleicons.org/cloudinary/3448C5" width="56" height="56" alt="Cloudinary"></a><br><sub><b>Cloudinary</b></sub></td>
+<td align="center" width="110"><a href="#t-neon" title="Neon"><img src="https://cdn.simpleicons.org/neon/00E599" width="56" height="56" alt="Neon"></a><br><sub><b>Neon</b></sub></td>
+<td align="center" width="110"><a href="#t-n8n" title="n8n"><img src="https://cdn.simpleicons.org/n8n/EA4B71" width="56" height="56" alt="n8n"></a><br><sub><b>n8n</b></sub></td>
+</tr>
+</table>
 
 </div>
 <!--
